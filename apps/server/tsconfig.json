@@ -1,0 +1,20 @@
+{
+  "extends": "@example/ts-config/base.json",
+  "compilerOptions": {
+    "lib": [
+      "es2023"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "esModuleInterop": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+      "@example/transactional/*": [
+        "../../packages/transactional/emails/*"
+      ]
+    }
+  }
+}

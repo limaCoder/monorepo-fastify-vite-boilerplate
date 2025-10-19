@@ -1,0 +1,14 @@
+{
+  "extends": "@example/ts-config/base.json",
+  "include": [
+    "src/**/*.ts"
+  ],
+  "exclude": [
+    "dist/**",
+    "build/**"
+  ],
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "Bundler"
+  }
+}

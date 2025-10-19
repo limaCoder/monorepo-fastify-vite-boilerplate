@@ -1,0 +1,15 @@
+{
+  "extends": "@example/ts-config/react.json",
+  "include": [
+    "emails"
+  ],
+  "exclude": [
+    "dist",
+    "build",
+    "node_modules"
+  ],
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "Bundler"
+  }
+}

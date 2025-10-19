@@ -1,0 +1,196 @@
+{
+  "pages": {
+    "home": {
+      "title": "Example Leads"
+    },
+    "notFound": {
+      "description": "Oops! Page not found",
+      "button": "Back to home page"
+    }
+  },
+  "loading": {
+    "lead": "Loading leads...",
+    "opportunity": "Loading opportunities..."
+  },
+  "globals": {
+    "error": "Something went wrong",
+    "empty": "No data found"
+  },
+  "header": {
+    "alt": "Example Leads Logo"
+  },
+  "infiniteScroll": {
+    "loading_more": "Loading more..."
+  },
+  "sectionHeader": {
+    "title_leads": "Leads Management",
+    "title_opportunities": "Opportunities Management",
+    "description": "Manage your leads and opportunities.",
+    "button": "Create Lead"
+  },
+  "searchAndFilters": {
+    "search_placeholder": "Search by name or project...",
+    "score_button": "Score",
+    "status_filter_placeholder": "Filter by status",
+    "status_filter_all": "All statuses",
+    "status_filter_new": "New",
+    "status_filter_contacted": "Contacted",
+    "status_filter_qualified": "Qualified",
+    "status_filter_unqualified": "Unqualified",
+    "view_mode_grid": "Switch to grid view",
+    "view_mode_list": "Switch to list view"
+  },
+  "leadTable": {
+    "caption": "A list of your recent leads",
+    "client": "Client",
+    "project": "Project",
+    "company": "Company",
+    "channel": "Channel",
+    "contact": "Contact",
+    "status": "Status",
+    "score": "Score",
+    "actions": "Actions"
+  },
+  "opportunityTable": {
+    "caption": "A list of your recent opportunities",
+    "client": "Client",
+    "project": "Project",
+    "company": "Company",
+    "channel": "Channel",
+    "contact": "Contact",
+    "stage": "Stage",
+    "value": "Value",
+    "actions": "Actions"
+  },
+  "leadCreateSheet": {
+    "title": "Create New Lead",
+    "description": "Fill in the information to create a new lead in the system.",
+    "labels": {
+      "company": "Company",
+      "project": "Project",
+      "email": "Email",
+      "phone": "Phone",
+      "channel": "Channel",
+      "status": "Status",
+      "score": "Score"
+    },
+    "placeholders": {
+      "full_name": "Full name",
+      "position": "Position",
+      "company_name": "Company name",
+      "project_name": "Project name",
+      "email": "email@example.com",
+      "phone": "(11) 99999-9999",
+      "channel": "Source channel",
+      "score": "0-100"
+    },
+    "buttons": {
+      "cancel": "Cancel",
+      "create": "Create Lead",
+      "creating": "Creating..."
+    }
+  },
+  "leadEditSheet": {
+    "title": "Edit Lead",
+    "description": "Edit the lead's information or convert to an opportunity if qualified.",
+    "buttons": {
+      "convert": "Convert to Opportunity",
+      "save": "Save",
+      "saving": "Saving..."
+    },
+    "messages": {
+      "qualified_alert": "Lead must be qualified to convert"
+    }
+  },
+  "tabs": {
+    "leads": "Leads",
+    "opportunities": "Opportunities"
+  },
+  "opportunityEditSheet": {
+    "title": "Edit Opportunity",
+    "description": "Edit the opportunity information and update the stage and value.",
+    "labels": {
+      "name": "Name *",
+      "company": "Company *",
+      "position": "Position *",
+      "email": "Email *",
+      "phone": "Phone *",
+      "channel": "Channel *",
+      "project": "Project *",
+      "stage": "Stage *",
+      "amount": "Amount ($)",
+      "avatar_url": "Avatar URL"
+    },
+    "placeholders": {
+      "full_name": "Full name",
+      "company_name": "Company name",
+      "position": "Position in the company",
+      "email": "email@example.com",
+      "phone": "(11) 99999-9999",
+      "channel": "e.g., LinkedIn, Email, etc.",
+      "project_description": "Project description",
+      "select_stage": "Select the stage",
+      "amount": "0",
+      "avatar_url": "https://example.com/avatar.jpg"
+    },
+    "buttons": {
+      "cancel": "Cancel",
+      "save": "Save",
+      "saving": "Saving..."
+    }
+  },
+  "opportunityStages": {
+    "prospecting": "Prospecting",
+    "qualification": "Qualification",
+    "proposal": "Proposal",
+    "negotiation": "Negotiation",
+    "closed_won": "Closed Won",
+    "closed_lost": "Closed Lost"
+  },
+  "validation": {
+    "name_min": "Name must be at least 2 characters",
+    "name_max": "Name must be at most 100 characters",
+    "company_min": "Company must be at least 2 characters",
+    "company_max": "Company must be at most 100 characters",
+    "position_min": "Position must be at least 2 characters",
+    "position_max": "Position must be at most 100 characters",
+    "project_min": "Project must be at least 2 characters",
+    "project_max": "Project must be at most 200 characters",
+    "email_format": "Email must be a valid format",
+    "email_max": "Email must be at most 100 characters",
+    "phone_min": "Phone must be at least 10 characters",
+    "phone_max": "Phone must be at most 20 characters",
+    "phone_regex": "Phone must contain only numbers and valid special characters",
+    "channel_min": "Channel must be at least 2 characters",
+    "channel_max": "Channel must be at most 50 characters",
+    "amount_min": "Amount must be greater than or equal to 0",
+    "score_min": "Score must be greater than or equal to 0",
+    "score_max": "Score must be less than or equal to 100"
+  },
+  "leadActions": {
+    "options_label": "Lead options",
+    "edit": "Edit",
+    "delete": "Delete"
+  },
+  "leadDeleteDialog": {
+    "title": "Confirm deletion",
+    "description": "Are you sure you want to delete the lead <strong>{{name}}</strong>? This action cannot be undone.",
+    "cancel": "Cancel",
+    "confirm": "Delete"
+  },
+  "tablePagination": {
+    "page_info": "Page {{currentPage}} of {{totalPages}} ({{totalItems}} items)",
+    "previous_page": "Go to previous page",
+    "next_page": "Go to next page",
+    "go_to_page": "Go to page {{page}}"
+  },
+  "localeSwitcher": {
+    "label": "Change language"
+  },
+  "theme": {
+    "label": "Change theme",
+    "light": "Light",
+    "dark": "Dark",
+    "default": "Theme"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "@example/auth",
+  "version": "0.0.0",
+  "private": true,
+  "main": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsup"
+  },
+  "dependencies": {
+    "@example/db": "workspace:*",
+    "better-auth": "~1.1.16",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@example/eslint-config": "workspace:*",
+    "@example/ts-config": "workspace:*",
+    "@types/node": "~22.13.1",
+    "typescript": "~5.7.3",
+    "tsup": "8.2.4"
+  }
+}

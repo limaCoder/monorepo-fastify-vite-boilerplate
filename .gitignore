@@ -1,0 +1,7 @@
+node_modules
+.turbo
+dist/
+storybook-static/
+.DS_Store
+coverage/
+.env

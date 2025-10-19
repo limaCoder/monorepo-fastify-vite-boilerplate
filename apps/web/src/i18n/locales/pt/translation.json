@@ -1,0 +1,196 @@
+{
+  "pages": {
+    "home": {
+      "title": "Example Leads"
+    },
+    "notFound": {
+      "description": "Oops! Página não encontrada",
+      "button": "Voltar para a página inicial"
+    }
+  },
+  "loading": {
+    "lead": "Carregando leads...",
+    "opportunity": "Carregando oportunidades..."
+  },
+  "globals": {
+    "error": "Algo deu errado",
+    "empty": "Nenhum dado encontrado"
+  },
+  "header": {
+    "alt": "Logo da Example Leads"
+  },
+  "sectionHeader": {
+    "title_leads": "Gerenciamento de Leads",
+    "title_opportunities": "Gerenciamento de Oportunidades",
+    "description": "Gerencie seus leads e oportunidades.",
+    "button": "Criar Lead"
+  },
+  "searchAndFilters": {
+    "search_placeholder": "Buscar por nome ou projeto...",
+    "score_button": "Score",
+    "status_filter_placeholder": "Filtrar por status",
+    "status_filter_all": "Todos os status",
+    "status_filter_new": "Novo",
+    "status_filter_contacted": "Contactado",
+    "status_filter_qualified": "Qualificado",
+    "status_filter_unqualified": "Não qualificado",
+    "view_mode_grid": "Alternar para visualização em grade",
+    "view_mode_list": "Alternar para visualização em lista"
+  },
+  "leadTable": {
+    "caption": "Uma lista dos seus leads recentes",
+    "client": "Cliente",
+    "project": "Projeto",
+    "company": "Empresa",
+    "channel": "Canal",
+    "contact": "Contato",
+    "status": "Status",
+    "score": "Pontuação",
+    "actions": "Ações"
+  },
+  "opportunityTable": {
+    "caption": "Uma lista de suas oportunidades recentes",
+    "client": "Cliente",
+    "project": "Projeto",
+    "company": "Empresa",
+    "channel": "Canal",
+    "contact": "Contato",
+    "stage": "Etapa",
+    "value": "Valor",
+    "actions": "Ações"
+  },
+  "leadCreateSheet": {
+    "title": "Criar Novo Lead",
+    "description": "Preencha as informações para criar um novo lead no sistema.",
+    "labels": {
+      "company": "Empresa",
+      "project": "Projeto",
+      "email": "Email",
+      "phone": "Telefone",
+      "channel": "Canal",
+      "status": "Status",
+      "score": "Score"
+    },
+    "placeholders": {
+      "full_name": "Nome completo",
+      "position": "Cargo",
+      "company_name": "Nome da empresa",
+      "project_name": "Nome do projeto",
+      "email": "email@exemplo.com",
+      "phone": "(11) 99999-9999",
+      "channel": "Canal de origem",
+      "score": "0-100"
+    },
+    "buttons": {
+      "cancel": "Cancelar",
+      "create": "Criar Lead",
+      "creating": "Criando..."
+    }
+  },
+  "leadEditSheet": {
+    "title": "Editar Lead",
+    "description": "Edite as informações do lead ou converta para oportunidade se qualificado.",
+    "buttons": {
+      "convert": "Converter para Oportunidade",
+      "save": "Salvar",
+      "saving": "Salvando..."
+    },
+    "messages": {
+      "qualified_alert": "O lead precisa ser qualificado para converter"
+    }
+  },
+  "tabs": {
+    "leads": "Leads",
+    "opportunities": "Oportunidades"
+  },
+  "opportunityEditSheet": {
+    "title": "Editar Oportunidade",
+    "description": "Edite as informações da oportunidade e atualize a etapa e o valor.",
+    "labels": {
+      "name": "Nome *",
+      "company": "Empresa *",
+      "position": "Cargo *",
+      "email": "Email *",
+      "phone": "Telefone *",
+      "channel": "Canal *",
+      "project": "Projeto *",
+      "stage": "Etapa *",
+      "amount": "Valor (R$)",
+      "avatar_url": "URL do Avatar"
+    },
+    "placeholders": {
+      "full_name": "Nome completo",
+      "company_name": "Nome da empresa",
+      "position": "Cargo na empresa",
+      "email": "email@exemplo.com",
+      "phone": "(11) 99999-9999",
+      "channel": "Ex: LinkedIn, Email, etc.",
+      "project_description": "Descrição do projeto",
+      "select_stage": "Selecione a etapa",
+      "amount": "0",
+      "avatar_url": "https://exemplo.com/avatar.jpg"
+    },
+    "buttons": {
+      "cancel": "Cancelar",
+      "save": "Salvar",
+      "saving": "Salvando..."
+    }
+  },
+  "opportunityStages": {
+    "prospecting": "Prospecção",
+    "qualification": "Qualificação",
+    "proposal": "Proposta",
+    "negotiation": "Negociação",
+    "closed_won": "Fechado Ganho",
+    "closed_lost": "Fechado Perdido"
+  },
+  "validation": {
+    "name_min": "Nome deve ter pelo menos 2 caracteres",
+    "name_max": "Nome deve ter no máximo 100 caracteres",
+    "company_min": "Empresa deve ter pelo menos 2 caracteres",
+    "company_max": "Empresa deve ter no máximo 100 caracteres",
+    "position_min": "Cargo deve ter pelo menos 2 caracteres",
+    "position_max": "Cargo deve ter no máximo 100 caracteres",
+    "project_min": "Projeto deve ter pelo menos 2 caracteres",
+    "project_max": "Projeto deve ter no máximo 200 caracteres",
+    "email_format": "Email deve ter um formato válido",
+    "email_max": "Email deve ter no máximo 100 caracteres",
+    "phone_min": "Telefone deve ter pelo menos 10 caracteres",
+    "phone_max": "Telefone deve ter no máximo 20 caracteres",
+    "phone_regex": "Telefone deve conter apenas números e caracteres especiais válidos",
+    "channel_min": "Canal deve ter pelo menos 2 caracteres",
+    "channel_max": "Canal deve ter no máximo 50 caracteres",
+    "amount_min": "Valor deve ser maior ou igual a 0",
+    "score_min": "Score deve ser maior ou igual a 0",
+    "score_max": "Score deve ser menor ou igual a 100"
+  },
+  "infiniteScroll": {
+    "loading_more": "Carregando mais..."
+  },
+  "leadActions": {
+    "options_label": "Opções do lead",
+    "edit": "Editar",
+    "delete": "Deletar"
+  },
+  "leadDeleteDialog": {
+    "title": "Você tem certeza que deseja excluir este lead?",
+    "description": "Tem certeza que deseja excluir o lead <strong>{{name}}</strong>? Esta ação não pode ser desfeita.",
+    "cancel": "Cancelar",
+    "confirm": "Excluir"
+  },
+  "tablePagination": {
+    "page_info": "Página {{currentPage}} de {{totalPages}} ({{totalItems}} itens)",
+    "previous_page": "Ir para a página anterior",
+    "next_page": "Ir para a próxima página",
+    "go_to_page": "Ir para a página {{page}}"
+  },
+  "localeSwitcher": {
+    "label": "Alterar idioma"
+  },
+  "theme": {
+    "label": "Alterar tema",
+    "light": "Claro",
+    "dark": "Escuro",
+    "default": "Tema"
+  }
+}
